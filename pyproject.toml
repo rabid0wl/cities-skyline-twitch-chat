@@ -7,6 +7,10 @@ name = "cs2-chat-sim"
 version = "0.1.0"
 description = "Twitch-chat-style co-pilot for Cities Skylines 2 sessions: parallel chatter + advisor LLM tiers."
 requires-python = ">=3.10"
+license = { text = "MIT" }
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+]
 dependencies = [
     "openai>=1.50",
     "mss>=9.0",

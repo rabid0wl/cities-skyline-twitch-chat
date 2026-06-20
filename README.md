@@ -93,4 +93,4 @@ The chatter is intentionally **unfiltered** when `SAFE_MODE = False` (the defaul
 
 ## License
 
-No license specified yet — all rights reserved by default until one is added.
+[MIT](LICENSE) © 2026 Dylan Ragsdale
