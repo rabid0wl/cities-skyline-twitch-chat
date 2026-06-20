@@ -1,0 +1,33 @@
+# Secrets / local env
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Runtime-generated advisor journals (keep the folder, ignore session files)
+journal/*.md
+!journal/.gitkeep
+
+# Debug / capture diagnostics
+debug-screenshot*.png
+*.log
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
